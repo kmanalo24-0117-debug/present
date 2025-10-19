@@ -1,0 +1,9 @@
+operation = {'+' : lambda a, b: a + b, ' - ' : lambda a, b: a - b,
+             '*' : lambda a, b: a - b, '/ '  : lambda a, b: a / b }
+             
+print("Enter the integres: ")
+x = int(input())
+y = int(input())
+op + input*("Enter operation(+,-,*,/): ")
+
+print("Result: ",operation[op](x,y))
